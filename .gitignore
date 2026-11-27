@@ -1,0 +1,7 @@
+# Build output
+.pio/
+tools/simulator/simulator
+
+# Local configuration with credentials
+src/secrets.h
+backend/.env

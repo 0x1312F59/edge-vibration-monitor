@@ -1,0 +1,11 @@
+{
+  "name": "vibration",
+  "version": "0.1.0",
+  "description": "Portable vibration analysis core: FFT, spectral features, baseline learning and anomaly detection.",
+  "frameworks": "*",
+  "platforms": "*",
+  "build": {
+    "flags": "-std=gnu++17",
+    "unflags": "-std=gnu++11"
+  }
+}

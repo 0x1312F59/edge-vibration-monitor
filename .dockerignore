@@ -1,0 +1,4 @@
+.git
+.pio
+backend/.env
+tools/simulator/simulator
